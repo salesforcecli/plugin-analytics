@@ -1,3 +1,12 @@
+## [1.4.93](https://github.com/salesforcecli/plugin-analytics/compare/1.4.92...1.4.93) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([#895](https://github.com/salesforcecli/plugin-analytics/issues/895)) ([e0184cc](https://github.com/salesforcecli/plugin-analytics/commit/e0184cc8ebe7ce6d9ee5df348da6284ed8e7fa8b))
+
+
+
 ## [1.4.92](https://github.com/salesforcecli/plugin-analytics/compare/1.4.91...1.4.92) (2026-12-06)
 
 
