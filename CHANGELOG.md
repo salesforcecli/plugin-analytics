@@ -1,3 +1,12 @@
+## [1.4.92](https://github.com/salesforcecli/plugin-analytics/compare/1.4.91...1.4.92) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#894](https://github.com/salesforcecli/plugin-analytics/issues/894)) ([321da96](https://github.com/salesforcecli/plugin-analytics/commit/321da9636611b4ce8ac706d4abf758467d0117db))
+
+
+
 ## [1.4.91](https://github.com/salesforcecli/plugin-analytics/compare/1.4.90...1.4.91) (2026-11-18)
 
 
