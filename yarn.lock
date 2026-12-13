@@ -1392,10 +1392,10 @@
     wrap-ansi "^7.0.0"
     wsl-utils "^0.4.0"
 
-"@oclif/core@^5.0.0", "@oclif/core@^5.1.11":
-  version "5.1.12"
-  resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.12.tgz#19ea10358248b169b67cfd98eef7be2b43a8cbd4"
-  integrity sha512-t8W/ljOb9DIsFNXbfLU4UpZ8+C/X0QuvJOuQXQVCthiw5zSdwKnKoq7HmyBUJwwo28302eiN0rRj8vN9k1U1Mw==
+"@oclif/core@^5.0.0", "@oclif/core@^5.1.15":
+  version "5.1.17"
+  resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.17.tgz#0adf294475ac7587d6ee26cd42215771abb731f4"
+  integrity sha512-1uljF/F9RWNe1ZM+KKTUzIGmLmfhrfMFw39ZV6OFKKGRIil9HavTlbknhyOw63lGWxdwgEnlcVJlJqF/g9CJ0Q==
   dependencies:
     ansi-escapes "^4.3.2"
     ansis "^3.17.0"
@@ -1406,7 +1406,7 @@
     get-package-type "^0.1.0"
     indent-string "^4.0.0"
     lilconfig "^3.1.3"
-    minimatch "^11.0.1"
+    minimatch "^11.0.10"
     semver "^7.8.1"
     string-width "^4.2.3"
     supports-color "^8"
@@ -1543,7 +1543,7 @@
     ts-retry-promise "^0.8.1"
     zod "^4.1.12"
 
-"@salesforce/core@^9.1.10", "@salesforce/core@^9.5.0", "@salesforce/core@^9.6.0":
+"@salesforce/core@^9.1.10", "@salesforce/core@^9.6.0":
   version "9.6.1"
   resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.6.1.tgz#adeccf41bf784f5b433951a599ad4d4e96c32608"
   integrity sha512-rc9c5nVWxkFGL6hhK25QyzNfZfL9r/DLnMMPf0AKZDi8IAiPB1+uFGrvi/cVboivCu0y9j5miO/CvXvCeETzIw==
@@ -1623,13 +1623,13 @@
   dependencies:
     "@salesforce/ts-types" "^3.2.4"
 
-"@salesforce/plugin-command-reference@^3.1.162":
-  version "3.1.162"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-command-reference/-/plugin-command-reference-3.1.162.tgz#d1e1ca0ef96ce95960613e185afd56265070bd17"
-  integrity sha512-/s1rV3GhFR+IPu8s1CEoFtTEWyueLZ9d5UvZ73ISpLV6sa7HXtWuGRekDLMvx6Y5Mc5HQfPEW8YOfWcxUEAwcQ==
+"@salesforce/plugin-command-reference@^3.1.167":
+  version "3.1.167"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-command-reference/-/plugin-command-reference-3.1.167.tgz#d8abee73096ee21bd30ceeb30d3a1ec255fc24c0"
+  integrity sha512-DJqTD1GLWRrhpwq+kGGL2pjywHFaCgo3w8SN+cGMwA8aUZAPCQGUGzk3iY1hdfLQdHNLxj767id5VBf5kyE2eA==
   dependencies:
-    "@oclif/core" "^5.1.11"
-    "@salesforce/core" "^9.5.0"
+    "@oclif/core" "^5.1.15"
+    "@salesforce/core" "^9.6.0"
     "@salesforce/kit" "^4.0.10"
     "@salesforce/sf-plugins-core" "^13.0.9"
     "@salesforce/ts-types" "^3.2.2"
@@ -5349,10 +5349,10 @@ minimatch@^10.2.4, minimatch@^10.2.5, minimatch@^10.2.6:
   dependencies:
     brace-expansion "^5.0.8"
 
-minimatch@^11.0.1, "minimatch@^9.0.3 || ^10.1.2 || ^11.0.1":
-  version "11.0.8"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.8.tgz#715fc3509cd7f76ed9af2f702a98411b1b0288c8"
-  integrity sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig==
+minimatch@^11.0.10:
+  version "11.0.13"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.13.tgz#71d15b63ab3c587fff66f3bbdd4cd23a7b80479d"
+  integrity sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.0"
     brace-expansion "^5.0.12"
@@ -5377,6 +5377,14 @@ minimatch@^9.0.1, minimatch@^9.0.4:
   integrity sha512-KqWh+VchfxcMNRAJjj2tnsSJdNbHsVgnkBhTNrW7AjVo6OvLtxw8zfT9oLw1JSohlFzJ8jCoTgaoXvJ+kHt6fw==
   dependencies:
     brace-expansion "^2.0.1"
+
+"minimatch@^9.0.3 || ^10.1.2 || ^11.0.1":
+  version "11.0.8"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.8.tgz#715fc3509cd7f76ed9af2f702a98411b1b0288c8"
+  integrity sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig==
+  dependencies:
+    "@isaacs/nonrecursive-glob-match" "^1.1.0"
+    brace-expansion "^5.0.12"
 
 minimatch@^9.0.5:
   version "9.0.9"
