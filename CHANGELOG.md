@@ -1,3 +1,12 @@
+## [1.4.94](https://github.com/salesforcecli/plugin-analytics/compare/1.4.93...1.4.94) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([#897](https://github.com/salesforcecli/plugin-analytics/issues/897)) ([9a93b92](https://github.com/salesforcecli/plugin-analytics/commit/9a93b9212625306ceb29a76e6d01d5158ab08ef8))
+
+
+
 ## [1.4.93](https://github.com/salesforcecli/plugin-analytics/compare/1.4.92...1.4.93) (2026-12-06)
 
 
