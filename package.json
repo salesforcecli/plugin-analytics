@@ -20,7 +20,7 @@
     "@salesforce/cli-plugins-testkit": "^5.3.96",
     "@salesforce/dev-scripts": "^15.0.0",
     "@salesforce/plugin-command-reference": "^3.1.167",
-    "@salesforce/ts-sinon": "^1.4.39",
+    "@salesforce/ts-sinon": "^1.4.47",
     "@types/chai": "^4.3.17",
     "@types/lodash.get": "^4.4.9",
     "@types/mocha": "^10.0.10",
