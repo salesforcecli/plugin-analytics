@@ -1,3 +1,12 @@
+## [1.4.95](https://github.com/salesforcecli/plugin-analytics/compare/1.4.94...1.4.95) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([#899](https://github.com/salesforcecli/plugin-analytics/issues/899)) ([6ae06ec](https://github.com/salesforcecli/plugin-analytics/commit/6ae06ec878dfca987421347fe6b7ce8017673270))
+
+
+
 ## [1.4.94](https://github.com/salesforcecli/plugin-analytics/compare/1.4.93...1.4.94) (2026-12-16)
 
 
